@@ -1,0 +1,19 @@
+[template]
+name = "x402 Full-Stack: Axum + React"
+description = "Full-stack payment application with Axum backend and React TypeScript frontend"
+version = "1.0.0"
+authors = ["x402 Community"]
+repository = "https://github.com/coinbase/x402-templates-fullstack"
+tags = ["fullstack", "axum", "react", "typescript", "payment", "complete"]
+min_rust_version = "1.70.0"
+min_x402_cli_version = "0.1.0"
+
+[parameters]
+project_name = { type = "string", default = "my-payment-app", pattern = "^[a-z][a-z0-9-]*$", description = "Project name (lowercase, alphanumeric and dashes)" }
+author = { type = "string", default = "Your Name", description = "Author name" }
+backend_port = { type = "string", default = "3000", pattern = "^[0-9]{4,5}$", description = "Backend server port" }
+frontend_port = { type = "string", default = "5173", pattern = "^[0-9]{4,5}$", description = "Frontend dev server port" }
+
+[files]
+include = ["backend/**/*", "frontend/**/*", "docker-compose.yml", ".env.example", ".gitignore", "README.md"]
+exclude = ["**/target/**/*", "**/node_modules/**/*", "**/dist/**/*", "**/.git/**/*", "*.log"]
